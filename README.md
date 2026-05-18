@@ -15,16 +15,6 @@
 
 ---
 
-## 🎓 Education
-**B.E. in Computer Science and Engineering**  
-- **Minor in Artificial Intelligence and Machine Learning**  
-- **CGPA**: 8.78 
-
-
----
-
----
-
 ## 📚 Certifications
 - IBM Specialization in AI/ML  
 - Foundations of Cloud IoT Edge ML (NPTEL)  
