@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm Garima Saigal 
 
-### Data Science | AI/ML Enthusiast | NLP | LLMs | Data Analysis
+### Data Science | GenAI | AI/ML| NLP | LLMs | Data Analysis
 
 ---
 
