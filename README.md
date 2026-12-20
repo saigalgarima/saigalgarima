@@ -15,9 +15,12 @@
 
 ---
 
-## 🌱 Open Source Contributions
+## 🌱 Open Source ML Contributions
 
-- **AutoXGB** · [Merged PR #318](https://github.com/esploro-group/autoxgb/pull/318). Added validation and regression tests so misspelled preprocessing options raise a clear error instead of silently changing how data is prepared.
+### [AutoXGB](https://github.com/esploro-group/autoxgb) · Tabular machine learning
+
+- **Temporal leakage detection** · Fixed the pre-training check so it can flag features dated after prediction time even when only one timestamp has a timezone. [Merged PR #319](https://github.com/esploro-group/autoxgb/pull/319)
+- **Feature preprocessing** · Added validation and regression tests to prevent misspelled encoding or scaling options from silently changing model inputs. [Merged PR #318](https://github.com/esploro-group/autoxgb/pull/318)
 
 ---
 
