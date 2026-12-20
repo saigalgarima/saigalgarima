@@ -15,6 +15,12 @@
 
 ---
 
+## 🌱 Open Source Contributions
+
+- **AutoXGB** · [Merged PR #318](https://github.com/esploro-group/autoxgb/pull/318). Added validation and regression tests so misspelled preprocessing options raise a clear error instead of silently changing how data is prepared.
+
+---
+
 ## 📚 Certifications
 - IBM Specialization in AI/ML  
 - Foundations of Cloud IoT Edge ML (NPTEL)  
